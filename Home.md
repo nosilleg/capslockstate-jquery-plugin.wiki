@@ -1,0 +1,1 @@
+Welcome to the capslockstate-jquery-plugin wiki!
