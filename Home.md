@@ -2,3 +2,4 @@ The capslockstate jQuery plugin monitors the state of the Caps Lock key.  With t
 
 * [Usage](./Usage)
 * [Demonstration](http://jsfiddle.net/nosilleg/zVCU5/)
+* [Version history](./Version-history)
