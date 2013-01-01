@@ -13,5 +13,5 @@ capslockstate provides several benefits over other methods of tracking the Cap L
 * [Usage](./wiki/Usage)
 * Demonstrations
     1. [basic events](http://jsfiddle.net/nosilleg/zVCU5/)
-    2. [onFocus](http://jsfiddle.net/nosilleg/tBB58/)
+    2. [on input focus](http://jsfiddle.net/nosilleg/tBB58/)
 * [Version history](./wiki/Version-history)
