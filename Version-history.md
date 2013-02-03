@@ -1,3 +1,7 @@
+## 1.2.1
+
+* More accurate determination of state changes on Mac
+
 ## 1.2.0
 
 * Rename javascript file to `jquery.capslockstate.js` from `jquery-capslockstate.js`
